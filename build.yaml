@@ -23,8 +23,5 @@ include:
     shield: snap_left
   - board: seeeduino_xiao_ble
     shield: snap_right
-include:
-  - board: seeeduino_xiao_ble
-    shield: snap_left
-  - board: seeeduino_xiao_ble
-    shield: snap_right
+  - board: nrfmicro_13_52833
+    shield: naked60
